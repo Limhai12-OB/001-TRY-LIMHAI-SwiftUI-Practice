@@ -1,0 +1,526 @@
+[
+  {
+    "id": "shak",
+    "name": "Shakshuka",
+    "category": "Breakfast",
+    "minutes": 25,
+    "servings": 2,
+    "image": "recipe0",
+    "description": "Eggs poached in a spiced tomato and pepper sauce, finished with crumbled feta.",
+    "ingredients": [
+      {
+        "quantity": 4.0,
+        "unit": "",
+        "name": "eggs",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 400.0,
+        "unit": "g",
+        "name": "crushed tomatoes",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "red pepper",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "onion",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 3.0,
+        "unit": "cloves",
+        "name": "garlic",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "tsp",
+        "name": "ground cumin",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 60.0,
+        "unit": "g",
+        "name": "feta",
+        "aisle": "Dairy & Eggs"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Warm the olive oil in a wide pan over medium heat.",
+        "seconds": 0
+      },
+      {
+        "text": "Add the pepper and onion. Cook until soft and just starting to colour.",
+        "seconds": 480
+      },
+      {
+        "text": "Stir in the garlic and cumin, then the tomatoes. Simmer until thick.",
+        "seconds": 600
+      },
+      {
+        "text": "Make four wells, crack in the eggs, cover and cook until the whites set.",
+        "seconds": 360
+      }
+    ]
+  },
+  {
+    "id": "benedict",
+    "name": "Salmon Eggs Benedict",
+    "category": "Breakfast",
+    "minutes": 20,
+    "servings": 2,
+    "image": "recipe1",
+    "description": "Toasted muffins, smoked salmon and poached eggs under a quick lemon hollandaise.",
+    "ingredients": [
+      {
+        "quantity": 2.0,
+        "unit": "",
+        "name": "english muffins",
+        "aisle": "Bakery"
+      },
+      {
+        "quantity": 150.0,
+        "unit": "g",
+        "name": "smoked salmon",
+        "aisle": "Seafood"
+      },
+      {
+        "quantity": 6.0,
+        "unit": "",
+        "name": "eggs",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 100.0,
+        "unit": "g",
+        "name": "butter",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "lemon",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "bunch",
+        "name": "chives",
+        "aisle": "Produce"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Melt the butter and keep it warm.",
+        "seconds": 0
+      },
+      {
+        "text": "Whisk 2 yolks with lemon juice over simmering water, then slowly add the butter.",
+        "seconds": 300
+      },
+      {
+        "text": "Poach the remaining eggs in barely simmering water.",
+        "seconds": 180
+      },
+      {
+        "text": "Toast the muffins, then top with salmon, eggs and sauce.",
+        "seconds": 0
+      }
+    ]
+  },
+  {
+    "id": "pancake",
+    "name": "Fluffy Pancakes",
+    "category": "Breakfast",
+    "minutes": 20,
+    "servings": 2,
+    "image": "recipe2",
+    "description": "Thick, soft pancakes stacked high with berries and maple syrup.",
+    "ingredients": [
+      {
+        "quantity": 150.0,
+        "unit": "g",
+        "name": "flour",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 200.0,
+        "unit": "ml",
+        "name": "milk",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "egg",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 2.0,
+        "unit": "tsp",
+        "name": "baking powder",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 20.0,
+        "unit": "g",
+        "name": "butter",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 125.0,
+        "unit": "g",
+        "name": "blueberries",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 3.0,
+        "unit": "tbsp",
+        "name": "maple syrup",
+        "aisle": "Pantry"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Whisk the flour and baking powder, then beat in the milk and egg.",
+        "seconds": 0
+      },
+      {
+        "text": "Rest the batter while the pan heats.",
+        "seconds": 300
+      },
+      {
+        "text": "Cook ladlefuls in butter until bubbles form, then flip.",
+        "seconds": 240
+      },
+      {
+        "text": "Stack and top with berries and syrup.",
+        "seconds": 0
+      }
+    ]
+  },
+  {
+    "id": "salad",
+    "name": "Salmon Avocado Salad",
+    "category": "Lunch",
+    "minutes": 15,
+    "servings": 2,
+    "image": "recipe3",
+    "description": "Crisp-skinned salmon over rocket and avocado with a sharp lemon dressing.",
+    "ingredients": [
+      {
+        "quantity": 2.0,
+        "unit": "",
+        "name": "salmon fillets",
+        "aisle": "Seafood"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "avocado",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 70.0,
+        "unit": "g",
+        "name": "rocket",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "lemon",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "name": "olive oil",
+        "aisle": "Pantry"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Season the salmon and start it skin-side down in a hot pan.",
+        "seconds": 360
+      },
+      {
+        "text": "Flip and cook for one more minute.",
+        "seconds": 60
+      },
+      {
+        "text": "Toss the rocket and avocado with lemon and oil, then top with the salmon.",
+        "seconds": 0
+      }
+    ]
+  },
+  {
+    "id": "fajitas",
+    "name": "Chickpea Fajitas",
+    "category": "Lunch",
+    "minutes": 25,
+    "servings": 2,
+    "image": "recipe4",
+    "description": "Smoky roasted chickpeas and peppers in warm tortillas with lime guacamole.",
+    "ingredients": [
+      {
+        "quantity": 1.0,
+        "unit": "can",
+        "name": "chickpeas",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "red pepper",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "onion",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "tsp",
+        "name": "smoked paprika",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 4.0,
+        "unit": "",
+        "name": "tortillas",
+        "aisle": "Bakery"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "avocado",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "",
+        "name": "lime",
+        "aisle": "Produce"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Toss the chickpeas, pepper and onion with paprika and oil.",
+        "seconds": 0
+      },
+      {
+        "text": "Roast at 200\u00b0C until crisp at the edges.",
+        "seconds": 1200
+      },
+      {
+        "text": "Mash the avocado with lime and a pinch of salt.",
+        "seconds": 0
+      },
+      {
+        "text": "Warm the tortillas and fill.",
+        "seconds": 0
+      }
+    ]
+  },
+  {
+    "id": "penne",
+    "name": "Spicy Arrabiata Penne",
+    "category": "Dinner",
+    "minutes": 25,
+    "servings": 2,
+    "image": "recipe5",
+    "description": "Penne in a garlicky tomato sauce with plenty of chilli.",
+    "ingredients": [
+      {
+        "quantity": 200.0,
+        "unit": "g",
+        "name": "penne",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 400.0,
+        "unit": "g",
+        "name": "crushed tomatoes",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 3.0,
+        "unit": "cloves",
+        "name": "garlic",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "tsp",
+        "name": "chilli flakes",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "bunch",
+        "name": "basil",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 30.0,
+        "unit": "g",
+        "name": "parmesan",
+        "aisle": "Dairy & Eggs"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Boil the penne in well-salted water.",
+        "seconds": 600
+      },
+      {
+        "text": "Fry garlic and chilli in olive oil, add the tomatoes and simmer.",
+        "seconds": 600
+      },
+      {
+        "text": "Toss the pasta through the sauce with basil and parmesan.",
+        "seconds": 0
+      }
+    ]
+  },
+  {
+    "id": "cannelloni",
+    "name": "Spinach & Ricotta Cannelloni",
+    "category": "Dinner",
+    "minutes": 50,
+    "servings": 4,
+    "image": "recipe6",
+    "description": "Pasta tubes filled with spinach and ricotta, baked under tomato and mozzarella.",
+    "ingredients": [
+      {
+        "quantity": 12.0,
+        "unit": "",
+        "name": "cannelloni tubes",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 300.0,
+        "unit": "g",
+        "name": "spinach",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 250.0,
+        "unit": "g",
+        "name": "ricotta",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 400.0,
+        "unit": "g",
+        "name": "crushed tomatoes",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 125.0,
+        "unit": "g",
+        "name": "mozzarella",
+        "aisle": "Dairy & Eggs"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "pinch",
+        "name": "nutmeg",
+        "aisle": "Pantry"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Wilt the spinach, squeeze it dry and mix with ricotta and nutmeg.",
+        "seconds": 0
+      },
+      {
+        "text": "Fill the tubes and lay them in a baking dish.",
+        "seconds": 0
+      },
+      {
+        "text": "Cover with tomatoes and torn mozzarella.",
+        "seconds": 0
+      },
+      {
+        "text": "Bake at 190\u00b0C until bubbling.",
+        "seconds": 1800
+      }
+    ]
+  },
+  {
+    "id": "teriyaki",
+    "name": "Honey Teriyaki Salmon",
+    "category": "Dinner",
+    "minutes": 30,
+    "servings": 2,
+    "image": "recipe7",
+    "description": "Glossy honey-soy glazed salmon, great with rice and greens.",
+    "ingredients": [
+      {
+        "quantity": 2.0,
+        "unit": "",
+        "name": "salmon fillets",
+        "aisle": "Seafood"
+      },
+      {
+        "quantity": 3.0,
+        "unit": "tbsp",
+        "name": "soy sauce",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 2.0,
+        "unit": "tbsp",
+        "name": "honey",
+        "aisle": "Pantry"
+      },
+      {
+        "quantity": 1.0,
+        "unit": "thumb",
+        "name": "ginger",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 2.0,
+        "unit": "cloves",
+        "name": "garlic",
+        "aisle": "Produce"
+      },
+      {
+        "quantity": 150.0,
+        "unit": "g",
+        "name": "rice",
+        "aisle": "Pantry"
+      }
+    ],
+    "steps": [
+      {
+        "text": "Start the rice.",
+        "seconds": 900
+      },
+      {
+        "text": "Mix soy, honey, grated ginger and garlic.",
+        "seconds": 0
+      },
+      {
+        "text": "Sear the salmon, pour in the glaze and reduce until sticky.",
+        "seconds": 480
+      },
+      {
+        "text": "Serve over rice with sesame seeds.",
+        "seconds": 0
+      }
+    ]
+  }
+]
